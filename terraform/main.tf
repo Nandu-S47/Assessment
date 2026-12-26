@@ -4,7 +4,7 @@ module "resource_group" {
   rg_name     = "assessment"
   rg_location = "Central US"
 }
-*/
+
 module "resource_group_databricks" {
   source      = "./modules/resource_group"
   rg_name     = "azdatabricks"
@@ -58,7 +58,9 @@ module "vm" {
   logs_store_sg_id              = module.storage_account.logs_storage_account_id
 
 }
-*/
+
+
+
 module "storage_account" {
   source                         = "./modules/storage_account"
   sa_name                        = "azapiwebapp"
