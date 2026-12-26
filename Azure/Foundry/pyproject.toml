@@ -1,0 +1,11 @@
+[project]
+name = "foundry"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.7.1",
+    "langchain-azure-ai>=1.4.3",
+    "langchain-openai>=1.8.11",
+]
